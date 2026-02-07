@@ -55,7 +55,6 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    margin: 0;
 }
 
 a {
@@ -799,7 +798,7 @@ img {
     color: var(--gray-400);
     padding: 28px 0;
     text-align: center;
-    flex: 1;
+    margin-top: auto;
 }
 
 .footer p {
