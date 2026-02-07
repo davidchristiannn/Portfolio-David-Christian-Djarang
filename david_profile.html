@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Christian Djarang: Personal Brand & Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">David<span class="logo-accent">.</span></a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#skillsets" class="nav-link">Skillsets</a></li>
+                    <li><a href="index.html#projects" class="nav-link active">Projects</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <div class="social-icons">
+                    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:email@example.com" aria-label="Email" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    <a href="https://github.com/" target="_blank" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Detail -->
+    <section class="section project-detail-section">
+        <div class="container">
+            <!-- Back Button -->
+            <a href="index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Projects</span>
+            </a>
+
+            <div class="project-detail-layout">
+                <!-- Left Column: Info -->
+                <div class="project-detail-info" data-animate="fade-right">
+                    <h1 class="project-detail-title">David Christian Djarang: Personal Brand & Portfolio</h1>
+                    
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Category</span>
+                            <span class="meta-value">Full-Stack Website</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Tools</span>
+                            <span class="meta-value">Python, Flask, HTML, CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="project-description">
+                        <p>
+                            Developed a high-performance personal portfolio website using Python and the Flask framework to serve as a centralized digital hub for my professional identity. 
+                            This project showcases my ability to build a full-stack environment where clean backend logic meets elegant, responsive frontend design.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Gallery -->
+                <div class="project-gallery" data-animate="fade-left">
+                    <div class="gallery-grid">
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Profile David/Picture3.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Profile David/Picture4.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Profile David/Picture5.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Profile David/Picture6.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Profile David/Picture7.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Profile David/Picture8.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Profile David/Picture9.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Profile David/Picture10.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Created By DavidChristianDjarang | &copy; 2025 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" id="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="Project Image" id="lightbox-img">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

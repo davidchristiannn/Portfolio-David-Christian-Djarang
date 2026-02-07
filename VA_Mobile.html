@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Art: Immersive Mobile Experience (UIUX)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">David<span class="logo-accent">.</span></a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#skillsets" class="nav-link">Skillsets</a></li>
+                    <li><a href="index.html#projects" class="nav-link active">Projects</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <div class="social-icons">
+                    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:email@example.com" aria-label="Email" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    <a href="https://github.com/" target="_blank" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Detail -->
+    <section class="section project-detail-section">
+        <div class="container">
+            <!-- Back Button -->
+            <a href="index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Projects</span>
+            </a>
+
+            <div class="project-detail-layout">
+                <!-- Left Column: Info -->
+                <div class="project-detail-info" data-animate="fade-right">
+                    <h1 class="project-detail-title">Vision Art: Immersive Mobile Experience (UIUX)</h1>
+                    
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Category</span>
+                            <span class="meta-value">UI/UX Design</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Tools</span>
+                            <span class="meta-value">Figma</span>
+                        </div>
+                    </div>
+
+                    <div class="project-description">
+                        <p>
+                            Designed Vision Art, a sophisticated mobile platform dedicated to bridging the gap between digital artists and global collectors. 
+                            The design philosophy centers on "Visual Minimalism," ensuring that the interface never overshadows the artwork itself.
+                            By implementing a sleek, dark-themed aesthetic and fluid transition animations, 
+                            I created an immersive environment that replicates the feeling of walking through a high-end physical gallery.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Gallery -->
+                <div class="project-gallery" data-animate="fade-left">
+                    <div class="gallery-grid">
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Landing Page.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Main Login.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Login.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Opening Scene.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Account.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Building Contractors.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Messages.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/About Us.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Profiles.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Vision Art UIUX Mobile/Register.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Created By DavidChristianDjarang | &copy; 2025 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" id="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="Project Image" id="lightbox-img">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

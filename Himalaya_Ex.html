@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himalayan Expedition Data Insights</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">David<span class="logo-accent">.</span></a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#skillsets" class="nav-link">Skillsets</a></li>
+                    <li><a href="index.html#projects" class="nav-link active">Projects</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <div class="social-icons">
+                    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:email@example.com" aria-label="Email" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    <a href="https://github.com/" target="_blank" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Detail -->
+    <section class="section project-detail-section">
+        <div class="container">
+            <!-- Back Button -->
+            <a href="index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Projects</span>
+            </a>
+
+            <div class="project-detail-layout">
+                <!-- Left Column: Info -->
+                <div class="project-detail-info" data-animate="fade-right">
+                    <h1 class="project-detail-title">Himalayan Expedition Data Insights</h1>
+                    
+                    <div class="project-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Category</span>
+                            <span class="meta-value">Data Analysis</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Tools</span>
+                            <span class="meta-value"> Looker Studio, Spreadsheet</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Looker Studio</span>
+                            <span  class="meta-value">
+                                <a href="https://lookerstudio.google.com/s/u_dU8pa8nWE">Go to Looker Studio</a>
+                            </span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Spreadsheet</span>
+                            <span  class="meta-value">
+                                <a href="https://docs.google.com/spreadsheets/d/1bbA60siUtHinIssTx5P7IiPhw-BTNkz3am-5bN6FDQY/edit?usp=sharing">Go to Spreadsheet</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="project-description">
+                        <p>
+                            This dashboard provides a comprehensive analytical overview of historical climbing activity in the Himalayas, 
+                            tracking data from the early 20th century through 2024. Out of a total of 11,425 expeditions involving 106,035 
+                            people, the overall success rate stands at 63%, though 1,158 deaths have been recorded during these periods. 
+                            The data reveals that Mount Everest is the most frequented peak, followed by Ama Dablam and Cho Oyu, with the USA, 
+                            Japan, and the UK leading the world in total expedition counts. Seasonal trends show a significant preference 
+                            for the Spring and Autumn seasons, as evidenced by a massive spike in successful summits during May (3.9K) and October (3K).
+                            Demographically, the expedition community remains predominantly male, with women representing only 4.9% of the total participants. 
+                            While the most common outcome is a successful summit of the main peak, the primary obstacles leading to termination are bad weather and bad conditions, 
+                            followed by illness or Acute Mountain Sickness (AMS). Geographically, the Khumbu-Rolwaling region sees the highest volume of activity by a significant margin. 
+                            These insights collectively highlight the logistical complexities and environmental risks inherent in high-altitude mountaineering within the Himalayan range.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Gallery -->
+                <div class="project-gallery" data-animate="fade-left">
+                    <div class="gallery-grid">
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Himalaya Expedition/Insights1.png">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="Images/Portfolio Images/Himalaya Expedition/Insights2.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Created By DavidChristianDjarang | &copy; 2025 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" id="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="Project Image" id="lightbox-img">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
